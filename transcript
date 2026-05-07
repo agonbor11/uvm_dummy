@@ -1,0 +1,144 @@
+# reading modelsim.ini
+# Loading project dummy
+ls
+# dummy.cr.mti
+# dummy.mpf
+# modelsim.ini
+# modules
+# run.tcl
+# run_uvm.tcl
+# tb
+# transcript
+# tr_db.log
+# vsim.wlf
+# wlftan5uhw
+# wlftcd711r
+# wlftvtCWWn
+# work
+cd ..
+# reading modelsim.ini
+# reading /home/usuario/intelFPGA/20.1/modelsim_ase/linuxaloem/../modelsim.ini
+ls
+# FPGA
+# onboarding
+# tareas.vhd
+# trabajo_del_equipo
+cd trabajo_del_equipo
+ls
+# hdmi_example
+# mig
+# nuevo
+# simulation-3gsdi
+# ultimo
+# ultimo sdi
+# vivado
+# vivado.jou
+# vivado.log
+cd simulation-3gsdi
+ls
+# modelsim
+# README.txt
+# simulation-3gsdi
+# vivado_11099.backup.jou
+# vivado_11099.backup.log
+# vivado.jou
+# vivado.log
+# vivado_pid41652.str
+# xvlog.pb
+cd modelsim
+# reading modelsim.ini
+ls
+# compile.do
+# compile.log
+# file_info.txt
+# glbl.v
+# modelsim.ini
+# modelsim_lib
+# README.txt
+# simulate.do
+# simulate.log
+# tb_uhdsdi.sh
+# tb_uhdsdi.udo
+# vsim.wlf
+# wave.do
+do simulate.do
+# vsim -voptargs=""+acc"" -L xil_defaultlib -L v_smpte_uhdsdi_v1_0_14 -L unisims_ver -L unimacro_ver -L secureip -lib xil_defaultlib xil_defaultlib.tb_uhdsdi xil_defaultlib.glbl 
+# Start time: 11:10:11 on Apr 07,2026
+# Loading sv_std.std
+# Loading xil_defaultlib.clock_gen_sv_unit
+# Loading xil_defaultlib.tb_uhdsdi
+# Loading xil_defaultlib.clk_gen
+# Loading xil_defaultlib.sdi_master
+# Loading xil_defaultlib.sdi_slave
+# Loading xil_defaultlib.uhdsdi
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_to_demux
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_decoder
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_framer
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_trs_restore
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_demux_4
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_autorate
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_transport_detect
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_crc
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_crc2
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_rx_st352_pid_capture
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_channel
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_st352_pid_insert
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_trsgen
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_insert_ln
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_insert_crc
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_processor
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_video_decode
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_trs_detect
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_autodetect
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_flywheel
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_fly_horz
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_fly_vert
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_fly_fsm
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_fly_field
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_crc
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_crc16
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_rx
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_loc
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_anc_rx
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_tx
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_flags
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_edh_errcnt
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_output
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_mux
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_syncbit_insert
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_encoder
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_scrambler
+# Loading v_smpte_uhdsdi_v1_0_14.v_smpte_uhdsdi_v1_0_14_tx_bitrep_20b
+# Loading xil_defaultlib.glbl
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading xil_defaultlib.nidru_20_wrapper(behavioral)
+# Loading xil_defaultlib.dru
+# Loading ieee.numeric_std(body)
+# Loading xil_defaultlib.bs_flex(behavior)
+# Loading xil_defaultlib.rotwdt(behavior)
+# Loading xil_defaultlib.control(behavior)
+# ** Warning: (vsim-2685) [TFMPC] - Too few port connections for 'DUT'.  Expected 92, found 88.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_uhdsdi/DUT File: ../simulation-3gsdi/simulation-3gsdi.gen/sources_1/ip/uhdsdi/demo_tb/tb_uhdsdi.sv Line: 619
+# ** Warning: (vsim-3722) ../simulation-3gsdi/simulation-3gsdi.gen/sources_1/ip/uhdsdi/demo_tb/tb_uhdsdi.sv(619): [TFMPC] - Missing connection for port 'rx_st352_8'.
+# ** Warning: (vsim-3722) ../simulation-3gsdi/simulation-3gsdi.gen/sources_1/ip/uhdsdi/demo_tb/tb_uhdsdi.sv(619): [TFMPC] - Missing connection for port 'rx_st352_8_valid'.
+# ** Warning: (vsim-3722) ../simulation-3gsdi/simulation-3gsdi.gen/sources_1/ip/uhdsdi/demo_tb/tb_uhdsdi.sv(619): [TFMPC] - Missing connection for port 'rx_st352_9'.
+# ** Warning: (vsim-3722) ../simulation-3gsdi/simulation-3gsdi.gen/sources_1/ip/uhdsdi/demo_tb/tb_uhdsdi.sv(619): [TFMPC] - Missing connection for port 'rx_st352_9_valid'.
+# WARNING: No extended dataflow license exists
+# 1
+# 1
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# SDI MASTER : Core configured for 3G Video LEVEL B
+# SDI MASTER :: ======================================================
+# SDI MASTER :: Video Format -  1280X720 Progressive 60Hz configured
+# SDI MASTER :: ======================================================
+# End time: 11:10:17 on Apr 07,2026, Elapsed time: 0:00:06
+# Errors: 0, Warnings: 5

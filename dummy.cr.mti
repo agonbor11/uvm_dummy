@@ -1,0 +1,11 @@
+/home/usuario/intelFPGA/20.1/uvm-1.2/src/uvm_macros.svh {1 {vlog -work work -sv +incdir+/home/usuario/intelFPGA/20.1/uvm-1.2/src +incdir+/home/usuario/intelFPGA/20.1 -stats=none /home/usuario/intelFPGA/20.1/uvm-1.2/src/uvm_macros.svh
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+
+} {} {}} ./modules/dummy_if.sv {1 {vlog -work work -sv -stats=none /home/usuario/Escritorio/FPGA/modules/dummy_if.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling interface dummy_if
+
+Top level modules:
+	--none--
+
+} {} {}}

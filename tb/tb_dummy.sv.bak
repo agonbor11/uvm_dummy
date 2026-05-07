@@ -1,0 +1,54 @@
+`timescale 1ns/1ps
+
+module tb_dummy;
+
+    // Señales para la interfaz
+    logic clk;
+
+    // Instanciación de la interfaz
+    dummy_if vif (
+        .clk(clk)   // Conexión de la señal de reloj
+    );
+
+    // Instanciación del DUT (dummy)
+    dummy uut (
+        .vif(vif)  // Conexión de la interfaz al DUT
+    );
+
+    // Generador de reloj
+    initial begin
+        clk = 0;
+        forever #5 clk = ~clk;
+    end
+
+    // Estímulos
+    initial begin
+        // Inicialización
+        vif.aresetn = 0;
+        vif.div_register = 3'b000;
+        #10;   
+        vif.aresetn = 1;
+        #1000; 
+        vif.div_register = 3'b001;
+        #1000; 
+        vif.div_register = 3'b010;
+      #1000; 
+        vif.div_register = 3'b011;
+        #1000; 
+        vif.div_register = 3'b100;
+        #1000;
+        vif.div_register = 3'b101;
+        #1000; 
+        vif.div_register = 3'b111;
+        #1000; 
+        vif.div_register = 3'b000;
+        $finish;
+    end
+
+    // Monitorización (opcional) de las señales
+    initial begin
+        $monitor("At time %t: div_register = %b, aresetn = %b, clk_out = %b",
+                 $time, vif.div_register, vif.aresetn, vif.clk_out);
+    end
+
+endmodule
